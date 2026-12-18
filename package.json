@@ -1,0 +1,1 @@
+{"description":"Lanternfall — an original browser card duel against the Hollow Keeper.","license":"MIT","name":"lanternfall-duel","private":true,"scripts":{"serve":"node serve.ts","test":"node --test test/engine.test.mjs"},"type":"module","version":"1.0.0"}
